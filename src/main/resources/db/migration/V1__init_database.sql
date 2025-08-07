@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS post(
+    id BIGINT NOT NULL PRIMARY KEY,
+    title VARCHAR(255),
+    description VARCHAR(255)
+    );
